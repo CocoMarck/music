@@ -13,10 +13,10 @@
       \set Staff.instrumentName = "acordes"
       
       \repeat unfold 3{
-        c''8 r8 \chordmode{c'} r8 e''8 r8 \chordmode{c'} r8
-        g'8 r8 \chordmode{g} r8 g'8 r8 \chordmode{g} r8
-        d''8 r8 \chordmode{d'} r8 d''8 r8 \chordmode{d'} r8
-        g'8 r8 \chordmode{g} r8 g'8 r8 \chordmode{g} r8
+        c'8 r8 \chordmode{c} r8 e'8 r8 \chordmode{c} r8
+        g8 r8 \chordmode{g,} r8 b8 r8 \chordmode{g,} r8
+        d'8 r8 \chordmode{d} r8 d''8 r8 \chordmode{d} r8
+        g8 r8 \chordmode{g,} r8 b8 r8 \chordmode{g,} r8
       }
     }
     
@@ -44,10 +44,10 @@
       
       \repeat unfold 8{r1}
       \repeat unfold 1{
-        \repeat unfold 2{c''4 r8}
-        \repeat unfold 2{b'4 r8}
-        \repeat unfold 2{a'4 r8}
-        \repeat unfold 2{b'4 r8}
+        \repeat unfold 2{c''4 r4}
+        \repeat unfold 2{b'4 r4}
+        \repeat unfold 2{a'4 r4}
+        \repeat unfold 2{b'4 r4}
       }
     }
   >>
