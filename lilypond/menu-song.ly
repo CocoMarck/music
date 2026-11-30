@@ -14,6 +14,18 @@ arpeggio = \fixed c' {
     {a4 c4 e4 c4} {a4 c4 e4 c4} {g4 c4 e4 c4} {g4 b4 d4 b4} }
 
 
+% **Percusión:** bombo en los tiempos 1 y 3, caja o palmada en 2 y 4, hi-hat cerrado en corcheas.
+drum_todo = \drummode{
+    bd8 hh8 sn8 hh8 bd8 hh8 sn8 hh8}
+drum_hh = \drummode{
+    hh8 hh8 hh8 hh8 hh8 hh8 hh8 hh8}
+drum_hh_sn = \drummode{
+    hh8 hh8 sn8 hh8 hh8 hh8 sn8 hh8}
+
+% **Bajo:** la nota raíz de cada acorde, en negras, con onda cuadrada o sierra suave.
+bass_notes = \fixed c {
+    \repeat unfold 4 {a4} \repeat unfold 4 {f4} \repeat unfold 4 {c4} 
+    \repeat unfold 4 {g4}}
 
 % **Estructura** (16 compases en bucle):
 % **Compases 1–8:** pad, hi-hat y bajo; el bombo entra al compás 5.
@@ -30,8 +42,15 @@ arpeggio = \fixed c' {
             \set Staff.instrumentName = "Pad"
             \set Staff.midiInstrument = #"pad 4 (choir)"
 
-            \repeat unfold 6 { \pad_chords }
+            \repeat unfold 5 { \pad_chords }
         }
+        \new Staff {
+            \clef bass
+            \set Staff.instrumentName = "Bajo"
+            \set Staff.midiInstrument = #"acoustic bass"
+            \repeat unfold 5 { \bass_notes }
+        }
+
         \new Staff {
             \clef treble
             \set Staff.instrumentName = "Lead"
@@ -39,6 +58,16 @@ arpeggio = \fixed c' {
             
             \repeat unfold 8 { r1 }
             \repeat unfold 2 { \arpeggio }
+            \repeat unfold 4 { r1 }
+        }
+
+        \new DrumStaff \drummode {
+            \set Staff.instrumentName="Batería"
+            \repeat unfold 4 { \drum_hh }
+            \repeat unfold 4 { \drum_hh_sn }
+            \repeat unfold 8 { \drum_todo }
+            \repeat unfold 3 { \drum_hh_sn }
+            \drum_hh
         }
     >>
     \layout{}
