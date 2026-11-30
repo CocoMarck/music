@@ -23,7 +23,7 @@ drum_hh_sn = \drummode{
     hh8 hh8 sn8 hh8 hh8 hh8 sn8 hh8}
 
 % **Bajo:** la nota raíz de cada acorde, en negras, con onda cuadrada o sierra suave.
-bass_notes = \fixed c {
+bass_notes = \fixed c, {
     \repeat unfold 4 {a4} \repeat unfold 4 {f4} \repeat unfold 4 {c4} 
     \repeat unfold 4 {g4}}
 
@@ -47,7 +47,7 @@ bass_notes = \fixed c {
         \new Staff {
             \clef bass
             \set Staff.instrumentName = "Bajo"
-            \set Staff.midiInstrument = #"acoustic bass"
+            \set Staff.midiInstrument = #"synth bass 1"
             \repeat unfold 5 { \bass_notes }
         }
 
