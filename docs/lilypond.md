@@ -1,5 +1,6 @@
 # Lilypond
 - [Modificadores de acorde más usuales](https://lilypond.org/doc/v2.23/Documentation/notation/common-chord-modifiers.es.html)
+- [Escritura de notas](https://lilypond.org/doc/v2.24/Documentation/notation/writing-pitches.es.html). Subir o bajar octavas.
 
 ## Comandos
 #### Compilar:
