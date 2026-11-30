@@ -2,7 +2,7 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "LilyPond: archivo actual (compile.sh",
+            "label": "LilyPond: complile.sh file.ly",
             "type": "shell",
             "command": "./compile.sh \"${file}\"",
             "options": {"cwd": "${workspaceFolder}"},
@@ -12,14 +12,14 @@
                 "reveal": "always", "panel": "dedicated", "clear": true}
         },
         {
-            "label": "LilyPond: reproducir OGG actual",
+            "label": "LilyPond: play current file.ogg",
             "type": "shell",
             "command": "ffplay",
             "args": ["${workspaceFolder}/build/${fileBasenameNoExtension}.ogg"],
             "problemMatcher": []
         },
         {
-            "label": "LilyPond: ver lilypond actual",
+            "label": "LilyPond: show current file.pdf",
             "type": "shell",
             "command": "atril",
             "args": ["${workspaceFolder}/build/${fileBasenameNoExtension}.pdf"],

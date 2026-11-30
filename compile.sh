@@ -3,16 +3,16 @@ set -euo pipefail
 
 # Validar
 if [ $# -ne 1 ]; then
-    printf 'Uso: %s archivo.ly\n' "$0" >&2
+    printf 'Using: %s file.ly\n' "$0" >&2
     exit 1
 fi
 
 in=$1
 case "$in" in
     *.ly) ;;
-    *) printf 'Ignorado (no es .ly): %s\n' "$in" >&2; exit 0 ;;
+    *) printf 'Ignored (thats not a .ly): %s\n' "$in" >&2; exit 0 ;;
 esac
-[ -f "$in" ] || { printf 'No existe: %s\n' "$in" >&2; exit 1 ; }
+[ -f "$in" ] || { printf 'Not exists: %s\n' "$in" >&2; exit 1 ; }
 
 # Ejecutar
 mkdir -p build
