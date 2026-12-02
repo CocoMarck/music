@@ -15,9 +15,17 @@ description: Usar solo cuando se escribe, edita, revisa, compila, o se hace debu
 
 - Abrir PDF: Ver [tasks.json](../../../.vscode/tasks.json).
 
-- Referencia: Docs oficiales LilyPond; atajo local [lilypond.md](../../../docs/lilypond.md)
+- Referencia: Documentos oficiales LilyPond; atajo local [lilypond.md](../../../docs/lilypond.md)
 
 - Créditos: Escribe que fue generado por nombre de modelo/agente AI, y con comentario en `archivo.ly`, el prompt resumido.
+
+- Creación de nuevas canciones: Nunca te bases en otras canciones para hacer una nueva. Al menos que se te pida eso explícitamente.
+
+## Notas fuera del pentagrama (legibilidad)
+- Al menos una nota o acorde (de un conjunto de acordes, o de las notas de una melodía) debe quedar dentro de alguna de las 5 líneas del pentagrama.
+- Si el registro lo exige, cambiar la clave del pentagrama.
+- Recordar: cambiar clef no transpone audio, para transponer usar calve octavada.
+- Excepciones: armónicos, pasos rápidos y extremos de registro puede salir; no aplica a `DrumStaff`,
 
 ## Silencios en varias pistas (obligatorio)
 - Toda voz/pista tacet debe llevar silencios explícitos por toda su duración.
