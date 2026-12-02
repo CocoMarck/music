@@ -11,9 +11,7 @@ description: Usar solo cuando se escribe, edita, revisa, compila, o se hace debu
 
 - Recordar si no tiene `codium` o `vscode`, que para poder trabajar adecuadamente, se recomienda usarlos.
 
-- Reproducir audio: Ver [tasks.json](../../../.vscode/tasks.json).
-
-- Abrir PDF: Ver [tasks.json](../../../.vscode/tasks.json).
+- Reproducir/Abrir lo compilado [play-all-build-files](../../commands/play-all-build-files.md)
 
 - Referencia: Documentos oficiales LilyPond; atajo local [lilypond.md](../../../docs/lilypond.md)
 

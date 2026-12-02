@@ -29,7 +29,7 @@ flauta = \absolute {
 }
 
 guitarra = \absolute {
-  \clef treble
+  \clef "treble_8"
   \key c \major
   \time 4/4
   \set Staff.midiInstrument = #"acoustic guitar (nylon)"

@@ -75,7 +75,7 @@ ks_outro = \drummode { bd4 r2. }
     \new Staff {
       \tempo 4 = 140
       \time 4/4
-      \clef bass
+      \clef treble
       \set Staff.instrumentName = "Pad"
       \set Staff.midiInstrument = #"pad 2 (warm)"
       \repeat unfold 11 { \pad_prog }
@@ -93,7 +93,7 @@ ks_outro = \drummode { bd4 r2. }
     % Lead
     \new Staff {
       \time 4/4
-      \clef treble
+      \clef "treble^8"
       \set Staff.instrumentName = "Lead"
       \set Staff.midiInstrument = #"lead 2 (sawtooth)"
       \repeat unfold 8 { r1 }
