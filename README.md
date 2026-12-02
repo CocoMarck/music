@@ -6,4 +6,4 @@ Con `Ctrl+Win+B`, compilas con [script](./compile.sh), y [json](./.vscode/tasks.
 
 Con `Ctrl+Shift+P`, escribir `Tasks: Run Task`, darle enter, y elegir entre las opciones reproducir o ver.
 
-Pero necesitas estos [programas]((./requirements.txt)).
+Pero necesitas estos [programas](./requirements.txt).
