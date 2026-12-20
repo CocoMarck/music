@@ -76,25 +76,29 @@ drum_c = \drummode {
             \set Staff.midiInstrument = "recorder"
             \set Staff.instrumentName = "Melodia"
 
-            \repeat unfold 1 { \melodia_a }
-            \repeat unfold 1 { \melodia_b }
-            \repeat unfold 1 { \melodia_c }
+            \repeat unfold 2 { \melodia_a }
+            \repeat unfold 3 { \melodia_b }
+            \repeat unfold 3 { \melodia_c }
         }
         \new Staff {
             \clef bass
             \set Staff.midiInstrument = "acustic guitar (steel)"
             \set Staff.instrumentName = "Bajo"
             
+            \repeat unfold 4 { r1 }
             \repeat unfold 1 { \bajo_a }
-            \repeat unfold 1 { \bajo_b }
-            \repeat unfold 1 { \bajo_c }
+            \repeat unfold 3 { \bajo_b }
+            \repeat unfold 4 { r1 }
+            \repeat unfold 2 { \bajo_c }
         }
         \new DrumStaff {
             \set Staff.instrumentName = "Batería"
 
-            \repeat unfold 4 { \drum_a }
-            \repeat unfold 4 { \drum_b }
-            \repeat unfold 2 { \drum_c }
+            \repeat unfold 4 { r1 }
+            \repeat unfold 8 { \drum_a }
+            \repeat unfold 8 { \drum_b }
+            \repeat unfold 4 { r1 }
+            \repeat unfold 4 { \drum_c }
         }
     >>
     \layout{}
