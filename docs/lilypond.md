@@ -9,6 +9,8 @@
 - [Escritura de notas](https://lilypond.org/doc/v2.24/Documentation/notation/writing-pitches.es.html). Subir o bajar octavas.
 - [Notación básica de percusión](https://lilypond.org/doc/v2.25/Documentation/notation/basic-percussion-notation)
 - [Notas de percusión](https://lilypond.org/doc/v2.25/Documentation/notation/percussion-notes)
+- [Staff notation](https://lilypond.org/doc/v2.23/Documentation/snippets/staff-notation)
+- [Notas de percusión](https://lilypond.org/doc/v2.25/Documentation/notation/percussion-notes)
 
 ## Comandos
 #### Compilar:
