@@ -1,29 +1,66 @@
 \version "2.24.4"
 
-% Melodía feliz
-% Con ligamiento de notas, para mejor fluidas.
-melodia_simple = \fixed c'' {
+% Melodías felices
+%% Con ligamiento de notas, para mejor fluidez.
+%% A: Simple
+melodia_a = \fixed c'' {
     c4 r8 {d2 ~ d8}
     c1 
     c4 r8 {a,2 ~ a,8}
     f1 }
 
-melodia = \fixed c'' {
+%% B: Sigue simple, más ritmo, mismo contorno.
+melodia_b = \fixed c'' {
     c8 r8 d8 r8 d8 r8 f4
     c1 
     c8 r8 d8 r8 a,8 r8 c4 
     f1}
 
+%% C: evolución
+%%% Uso de tercera tercera (E), subir a G quita, y resuelva a C tónica.
+melodia_c = \fixed c'' {
+    c8 d8 e8 f8 e8 d8 c4 |
+    a,8 c8 d8 e8 d4 c4 |
+    c8 d8 e8 g8 f8 e8 d4 |
+    c2. r4 }
+
 % Bajo
-bajo = \fixed c {
-    g8 r8 g8 r8 a8 r8 a8 r8
-    g2 r2
-    g8 r8 g8 r8 e8 r8 e8 r8
+%%%% Raíces progresión de acordes `C`: `I-vi-IV-V-I`
+%% A: Notas largas
+bajo_a = \fixed c {
+    c4 r8 c8 ~ c2 |
+    c4 r8 c8 ~ c2 |
+    a,4 r8 a,8 ~ a,2 |
+    f,4 r8 f,8 ~ f,2 |
+}
+
+%% B: Máxima velocidad
+bajo_b = \fixed c {
+    c8 r8 c8 r8 g,8 r8 g,8 r8
+    c2 r2
+    c8 r8 c8 r8 f,8 r8 f,8 r8
+    f2 r2 }
+
+%% C: Velocidad intermedia. 
+bajo_c = \fixed c {
+    c8 r4 c8 r8 c8 r4
+    a,8 r4 a,8 r8 a,8 r4
+    f,8 r4 f,8 r8 g,8 r8 g,8
     c2 r2 }
 
 % Percusión
-drum_base = \drummode {
+%% A: Base
+drum_a = \drummode {
     bd8 r8 sn8 bd8 r8 bd8 sn8 r8 }
+
+%% A: Base con hh
+drum_b = \drummode {
+    bd8 hh8 sn8 bd8 hh8 bd8 sn8 hh8 }    
+
+%% C: Enfoque en hh
+drum_c = \drummode {
+    bd8 hh8 sn8 hh8 bd8 hh8 sn8 hh8 
+    bd8 hh8 sn8 hh8 hh8 bd8 sn8 hh8}
 
 % Partituras
 \header {
@@ -36,23 +73,28 @@ drum_base = \drummode {
             \time 4/4
             \clef treble
 
-            \set Staff.midiInstrument = "synth voice"
+            \set Staff.midiInstrument = "recorder"
             \set Staff.instrumentName = "Melodia"
 
-            \repeat unfold 1 { \melodia_simple }
-            \repeat unfold 1 { \melodia }
+            \repeat unfold 1 { \melodia_a }
+            \repeat unfold 1 { \melodia_b }
+            \repeat unfold 1 { \melodia_c }
         }
         \new Staff {
             \clef bass
-            \set Staff.midiInstrument = "contrabass"
+            \set Staff.midiInstrument = "acustic guitar (steel)"
             \set Staff.instrumentName = "Bajo"
             
-            \repeat unfold 2 { \bajo }
+            \repeat unfold 1 { \bajo_a }
+            \repeat unfold 1 { \bajo_b }
+            \repeat unfold 1 { \bajo_c }
         }
         \new DrumStaff {
             \set Staff.instrumentName = "Batería"
 
-            \repeat unfold 8 { \drum_base }
+            \repeat unfold 4 { \drum_a }
+            \repeat unfold 4 { \drum_b }
+            \repeat unfold 2 { \drum_c }
         }
     >>
     \layout{}

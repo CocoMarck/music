@@ -11,6 +11,7 @@
 - [Notas de percusión](https://lilypond.org/doc/v2.25/Documentation/notation/percussion-notes)
 - [Staff notation](https://lilypond.org/doc/v2.23/Documentation/snippets/staff-notation)
 - [Notas de percusión](https://lilypond.org/doc/v2.25/Documentation/notation/percussion-notes)
+- [Ligaduras de unión](https://lilypond.org/doc/v2.25/Documentation/notation/ties.es.html)
 
 ## Comandos
 #### Compilar:
