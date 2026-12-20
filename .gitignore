@@ -3,3 +3,6 @@
 *.pdf
 *.midi
 *.svg
+
+# Phython things
+*.py

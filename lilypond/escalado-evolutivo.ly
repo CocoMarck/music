@@ -82,7 +82,7 @@ drum_c = \drummode {
         }
         \new Staff {
             \clef bass
-            \set Staff.midiInstrument = "acustic guitar (steel)"
+            \set Staff.midiInstrument = "acoustic guitar (steel)"
             \set Staff.instrumentName = "Bajo"
             
             \repeat unfold 4 { r1 }
