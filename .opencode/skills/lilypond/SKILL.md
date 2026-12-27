@@ -19,6 +19,11 @@ description: Usar solo cuando se escribe, edita, revisa, compila, o se hace debu
 
 - Creación de nuevas canciones: Nunca te bases en otras canciones para hacer una nueva. Al menos que se te pida eso explícitamente.
 
+#### Para naming de `archivos.ly`
+Mantener prefijo `ai-`. Usa `lower-kebab-case`.
+
+Ejemplo: `ai-anything.ly`.
+
 ## Notas fuera del pentagrama (legibilidad)
 - Al menos una nota o acorde (de un conjunto de acordes, o de las notas de una melodía) debe quedar dentro de alguna de las 5 líneas del pentagrama.
 - Si el registro lo exige, cambiar la clave del pentagrama.
